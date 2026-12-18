@@ -4,12 +4,12 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![Weekly catalog](https://github.com/saromanov/awesome-anything/actions/workflows/weekly.yml/badge.svg)](https://github.com/saromanov/awesome-anything/actions/workflows/weekly.yml)
-[![Minimum stars](https://img.shields.io/badge/stars-3k%2B-7354c4)](CONTRIBUTING.md)
+[![Minimum stars](https://img.shields.io/badge/stars-1k%2B-7354c4)](CONTRIBUTING.md)
 [![Contributions welcome](https://img.shields.io/badge/PRs-welcome-16836b)](CONTRIBUTING.md)
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**24 projects · 3,000+ stars to qualify · December 18, 2026**
+**41 projects · 1,000+ stars to qualify · December 18, 2026**
 
 ## Contents
 
@@ -17,6 +17,7 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 - [Agents and learning](#agents-and-learning)
 - [Vision and video](#vision-and-video)
 - [Depth and 3D](#depth-and-3d)
+- [Collections and surveys](#collections-and-surveys)
 - [Contributing](#contributing)
 
 
@@ -33,6 +34,9 @@ _Read, build, port and optimize software._
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | 7.9k | Profile a slow command and compare proposed patches by runtime and memory use. |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 4.5k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
+| [coop-anything](https://github.com/cranebeaker/coop-anything) | 2.3k | Adapt a single-player game for online or split-screen co-op with an agent. |
+| [Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1.5k | Document how an application behaves and how its components fit together. |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | 1.3k | Review code and agent configurations against a set of security rules. |
 
 [↑ Back to contents](#contents)
 
@@ -48,6 +52,10 @@ _Connect agents to apps, documents and learning material._
 | [api-anything](https://github.com/goodnight000/api-anything) | 4.5k | Expose website interactions as API calls for agents. |
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
 | [harness-anything](https://github.com/yb2460/harness-anything) | 3.5k | Let agents operate Office, WPS, Zotero and Photoshop through a common interface. |
+| [transcribe-anything](https://github.com/zackees/transcribe-anything) | 1.5k | Transcribe a local media file or URL with Whisper. |
+| [RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | 1.3k | Study recursive self-improvement in agents using world models. |
+| [ontology-anything](https://github.com/gogoymh/ontology-anything) | 1.2k | Extract a structured ontology from documents and media with links to the source material. |
+| [motion-anything](https://github.com/nexu-io/motion-anything) | 1.2k | Describe an animation in chat and refine its motion with an agent. |
 
 [↑ Back to contents](#contents)
 
@@ -65,6 +73,11 @@ _Find, edit and track objects across images and video._
 | [sd-webui-segment-anything](https://github.com/continue-revolution/sd-webui-segment-anything) | 3.5k | Create masks directly inside Stable Diffusion WebUI. |
 | [Ask-Anything](https://github.com/OpenGVLab/Ask-Anything) | 3.4k | Ask questions about video content in a chat interface. |
 | [Segment-and-Track-Anything](https://github.com/z-x-yang/Segment-and-Track-Anything) | 3.1k | Segment multiple objects and follow them across video frames. |
+| [lang-segment-anything](https://github.com/luca-medeiros/lang-segment-anything) | 2.6k | Select regions in an image using a text prompt. |
+| [Semantic-Segment-Anything](https://github.com/LogosIntelligenceLab/Semantic-Segment-Anything) | 2.3k | Assign semantic category labels to masks produced by Segment Anything. |
+| [Caption-Anything](https://github.com/ttengwang/Caption-Anything) | 1.8k | Select an image region and generate a caption for it. |
+| [describe-anything](https://github.com/NVlabs/describe-anything) | 1.5k | Generate detailed descriptions of specific regions in images and videos. |
+| [sd-webui-inpaint-anything](https://github.com/Uminosachi/sd-webui-inpaint-anything) | 1.3k | Use Segment Anything masks for inpainting in Stable Diffusion WebUI. |
 
 [↑ Back to contents](#contents)
 
@@ -77,9 +90,25 @@ _Estimate distances and reconstruct scenes from camera captures._
 | [Depth-Anything](https://github.com/LiheYoung/Depth-Anything) | 8.3k | Estimate relative depth from a single image. |
 | [map-anything](https://github.com/facebookresearch/map-anything) | 4.1k | Reconstruct a scene in metric 3D from multiple views. |
 | [3d-model-anything](https://github.com/wesbos/3d-model-anything) | 3.6k | Capture photos and LiDAR on an iPhone and reconstruct a 3D model. |
+| [Video-Depth-Anything](https://github.com/DepthAnything/Video-Depth-Anything) | 2.4k | Estimate depth consistently across long video sequences. |
+
+[↑ Back to contents](#contents)
+
+## Collections and surveys
+
+_Explore research papers, implementations and case studies._
+
+| Project | Stars | What it covers |
+| --- | ---: | --- |
+| [Awesome-Anything](https://github.com/VainF/Awesome-Anything) | 1.9k | Research on general-purpose AI methods across objects, models and tasks. |
+| [Hedlen/awesome-segment-anything](https://github.com/Hedlen/awesome-segment-anything) | 1.7k | Papers, projects and tools built around Segment Anything. |
+| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1.3k | Case studies of agent-assisted reverse engineering. |
+| [liliu-avril/Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) | 1.2k | A research survey of Segment Anything and its applications. |
+
+[↑ Back to contents](#contents)
 
 ## Contributing
 
-Found another `*-anything` project with 3,000+ stars? [Read the selection criteria](CONTRIBUTING.md) and suggest it in a pull request.
+Found another `*-anything` project with 1,000+ stars? [Read the selection criteria](CONTRIBUTING.md) and suggest it in a pull request.
 
 [↑ Back to contents](#contents)

@@ -1,6 +1,6 @@
 # Contributing to Awesome Anything
 
-[Search GitHub](https://github.com/search?q=anything+in%3Aname+stars%3A%3E%3D3000+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc) for public, non-archived projects with at least 3,000 stars. Names must end in `-anything`, ignoring case. Skip forks, mirrors and duplicates.
+[Search GitHub](https://github.com/search?q=anything+in%3Aname+stars%3A%3E%3D1000+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc) for public, non-archived projects with at least 1,000 stars. Names must end in `-anything`, ignoring case. Skip forks, mirrors and duplicates.
 
 Open one pull request per project. Place the row in its category by descending star count, describe one concrete use in English and update the project total. Keep the table format so the weekly job can read the link.
 

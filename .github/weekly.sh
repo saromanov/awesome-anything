@@ -7,13 +7,13 @@ git config --local user.email '41898282+github-actions[bot]@users.noreply.github
 
 # Search only discovers candidates. Existing projects can fall below the cutoff.
 gh api --paginate -X GET search/repositories \
-  -f q='anything in:name stars:>=3000 archived:false fork:false is:public' \
+  -f q='anything in:name stars:>=1000 archived:false fork:false is:public' \
   -f sort=stars -F per_page=100 > "$tmp/pages"
 jq -es 'if any(.[]; .incomplete_results or .total_count > 1000)
   then error("Incomplete GitHub search, split query by star range")
   else [.[].items[] | select(.name | test("-anything$";"i"))]
   | unique_by(.id) end' "$tmp/pages" > "$tmp/new"
-grep '^| \[' README.md | cut -d/ -f4-5 | cut -d')' -f1 > "$tmp/list"
+grep '^| \[' README.md | cut -d"(" -f2 | cut -d/ -f4-5 | cut -d')' -f1 > "$tmp/list"
 while read -r repo; do
   gh api "repos/$repo" --jq '[.full_name,.stargazers_count] | @tsv'
 done < "$tmp/list" > "$tmp/counts"
