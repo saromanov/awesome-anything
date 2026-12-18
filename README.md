@@ -56,3 +56,9 @@ Star counts are a snapshot. Each section is sorted by stars.
 Start with [GitHub search](https://github.com/search?q=anything+in%3Aname+stars%3A%3E%3D3000+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc). Keep public, non-archived projects with the exact hyphenated suffix, ignoring case. Skip forks, mirrors and duplicate listings.
 
 To suggest a project, open a pull request with its GitHub link, current star count and a sentence describing what someone can do with it. When refreshing the ranking, update all counts and the snapshot date together.
+
+### Weekly reviews
+
+Every Monday at 04:17 UTC, [Weekly catalog](../../actions/workflows/weekly.yml) proposes one ranking update and one PR per new qualifying repository. An open ranking PR pauses further ranking proposals. Closing a project PR declines that repository permanently. Existing entries that fall below the threshold stay listed for manual review.
+
+Run the workflow manually with **Preview** checked to inspect diffs without publishing. For a new project, verify the generated description and move the row from New discoveries to its category before merging.

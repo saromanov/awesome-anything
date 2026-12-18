@@ -1,0 +1,26 @@
+name: Weekly catalog
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Preview changes without pushing branches or opening PRs
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: weekly-catalog
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/weekly.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW: ${{ inputs.preview || false }}
