@@ -5,14 +5,6 @@ base=$(git rev-parse HEAD)
 git config --local user.name 'github-actions[bot]'
 git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
-# Search only discovers candidates. Existing projects can fall below the cutoff.
-gh api --paginate -X GET search/repositories \
-  -f q='anything in:name stars:>=1000 archived:false fork:false is:public' \
-  -f sort=stars -F per_page=100 > "$tmp/pages"
-jq -es 'if any(.[]; .incomplete_results or .total_count > 1000)
-  then error("Incomplete GitHub search, split query by star range")
-  else [.[].items[] | select(.name | test("-anything$";"i"))]
-  | unique_by(.id) end' "$tmp/pages" > "$tmp/new"
 grep '^| \[' README.md | cut -d"(" -f2 | cut -d/ -f4-5 | cut -d')' -f1 > "$tmp/list"
 while read -r repo; do
   gh api "repos/$repo" --jq '[.full_name,.stargazers_count] | @tsv'
@@ -65,15 +57,30 @@ function flush( i,j,t) {
 {print}
 END {flush()}' "$tmp/counts" README.md > "$tmp/readme"
 cp "$tmp/readme" README.md
+cp .github/stars.json "$tmp/stars.json"
+bash .github/trending.sh "$(date -u +%F)" "$tmp/counts" "$tmp/stars.json" README.md
 if [[ ${PREVIEW:-true} == true ]]; then
   git diff -- README.md
   git restore README.md
-elif ! git diff --quiet -- README.md; then
-  git add README.md
-  git commit -m "Refresh weekly star rankings"
-  git push origin HEAD:main
-  base=$(git rev-parse HEAD)
+else
+  cp "$tmp/stars.json" .github/stars.json
+  if ! git diff --quiet -- README.md .github/stars.json; then
+    git add README.md .github/stars.json
+    git commit -m "Refresh weekly star rankings"
+    git push origin HEAD:main
+    base=$(git rev-parse HEAD)
+  fi
 fi
+
+if [[ ${SNAPSHOT_ONLY:-false} == true ]]; then exit 0; fi
+# Search only discovers candidates. Existing projects can fall below the cutoff.
+gh api --paginate -X GET search/repositories \
+  -f q='anything in:name stars:>=1000 archived:false fork:false is:public' \
+  -f sort=stars -F per_page=100 > "$tmp/pages"
+jq -es 'if any(.[]; .incomplete_results or .total_count > 1000)
+  then error("Incomplete GitHub search, split query by star range")
+  else [.[].items[] | select(.name | test("-anything$";"i"))]
+  | unique_by(.id) end' "$tmp/pages" > "$tmp/new"
 
 jq -r '.[] | [.id,.full_name,.stargazers_count,
   ((.description // .name) | gsub("[^a-zA-Z0-9 .,()+:/-]";" ") | gsub(" +";" ") | .[0:150])] | @tsv' "$tmp/new" > "$tmp/candidates"

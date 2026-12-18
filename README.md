@@ -13,6 +13,7 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 
 ## Contents
 
+- [Trending](#trending)
 - [Developer tools](#developer-tools)
 - [Agents and learning](#agents-and-learning)
 - [Vision and video](#vision-and-video)
@@ -20,6 +21,14 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 - [Collections and surveys](#collections-and-surveys)
 - [Contributing](#contributing)
 
+
+## Trending
+
+Top 10 by net stars gained over seven days. [How it works](CONTRIBUTING.md#trending)
+
+<!-- trending:start -->
+Collecting weekly data. Next comparison available on December 25, 2026 (UTC).
+<!-- trending:end -->
 
 ## Developer tools
 
