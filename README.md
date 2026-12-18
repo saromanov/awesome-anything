@@ -1,13 +1,28 @@
 # Awesome Anything
 
-A curated list of popular GitHub projects whose names end in `-anything`.
+<img align="right" width="132" src="assets/mark.svg" alt="Awesome Anything">
 
-**24 projects · 3,000+ stars each · December 18, 2026**
-Star counts are a snapshot. Each section is sorted by stars.
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Weekly catalog](https://github.com/saromanov/awesome-anything/actions/workflows/weekly.yml/badge.svg)](https://github.com/saromanov/awesome-anything/actions/workflows/weekly.yml)
+[![Minimum stars](https://img.shields.io/badge/stars-3k%2B-7354c4)](CONTRIBUTING.md)
+[![Contributions welcome](https://img.shields.io/badge/PRs-welcome-16836b)](CONTRIBUTING.md)
 
-[Developer tools](#developer-tools) · [Agents and learning](#agents-and-learning) · [Vision and video](#vision-and-video) · [Depth and 3D](#depth-and-3d)
+A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
+
+**24 projects · 3,000+ stars to qualify · December 18, 2026**
+
+## Contents
+
+- [Developer tools](#developer-tools)
+- [Agents and learning](#agents-and-learning)
+- [Vision and video](#vision-and-video)
+- [Depth and 3D](#depth-and-3d)
+- [Contributing](#contributing)
+
 
 ## Developer tools
+
+_Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
@@ -19,7 +34,11 @@ Star counts are a snapshot. Each section is sorted by stars.
 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | 7.9k | Profile a slow command and compare proposed patches by runtime and memory use. |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 4.5k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
 
+[↑ Back to contents](#contents)
+
 ## Agents and learning
+
+_Connect agents to apps, documents and learning material._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
@@ -30,7 +49,11 @@ Star counts are a snapshot. Each section is sorted by stars.
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
 | [harness-anything](https://github.com/yb2460/harness-anything) | 3.5k | Let agents operate Office, WPS, Zotero and Photoshop through a common interface. |
 
+[↑ Back to contents](#contents)
+
 ## Vision and video
+
+_Find, edit and track objects across images and video._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
@@ -43,7 +66,11 @@ Star counts are a snapshot. Each section is sorted by stars.
 | [Ask-Anything](https://github.com/OpenGVLab/Ask-Anything) | 3.4k | Ask questions about video content in a chat interface. |
 | [Segment-and-Track-Anything](https://github.com/z-x-yang/Segment-and-Track-Anything) | 3.1k | Segment multiple objects and follow them across video frames. |
 
+[↑ Back to contents](#contents)
+
 ## Depth and 3D
+
+_Estimate distances and reconstruct scenes from camera captures._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
@@ -51,14 +78,8 @@ Star counts are a snapshot. Each section is sorted by stars.
 | [map-anything](https://github.com/facebookresearch/map-anything) | 4.1k | Reconstruct a scene in metric 3D from multiple views. |
 | [3d-model-anything](https://github.com/wesbos/3d-model-anything) | 3.6k | Capture photos and LiDAR on an iPhone and reconstruct a 3D model. |
 
-## Selection and updates
+## Contributing
 
-Start with [GitHub search](https://github.com/search?q=anything+in%3Aname+stars%3A%3E%3D3000+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc). Keep public, non-archived projects with the exact hyphenated suffix, ignoring case. Skip forks, mirrors and duplicate listings.
+Found another `*-anything` project with 3,000+ stars? [Read the selection criteria](CONTRIBUTING.md) and suggest it in a pull request.
 
-To suggest a project, open a pull request with its GitHub link, current star count and a sentence describing what someone can do with it. When refreshing the ranking, update all counts and the snapshot date together.
-
-### Weekly reviews
-
-Every Monday at 04:17 UTC, [Weekly catalog](../../actions/workflows/weekly.yml) proposes one ranking update and one PR per new qualifying repository. An open ranking PR pauses further ranking proposals. Closing a project PR declines that repository permanently. Existing entries that fall below the threshold stay listed for manual review.
-
-Run the workflow manually with **Preview** checked to inspect diffs without publishing. For a new project, verify the generated description and move the row from New discoveries to its category before merging.
+[↑ Back to contents](#contents)

@@ -2,7 +2,6 @@
 set -euo pipefail
 tmp=$(mktemp -d)
 base=$(git rev-parse HEAD)
-if [[ ${PREVIEW:-true} != true ]] && [[ -n $(gh pr list --base main --json headRefName --limit 1000 --jq '.[].headRefName | select(startswith("bot/stars-"))') ]]; then skip_stars=true; fi
 git config --local user.name 'github-actions[bot]'
 git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
@@ -20,7 +19,7 @@ while read -r repo; do
 done < "$tmp/list" > "$tmp/counts"
 
 publish() {
-  local branch=$1 title=$2 body=$3 state
+  local branch=$1 title=$2 state
   git diff --quiet -- README.md && return 0
   if [[ ${PREVIEW:-true} == true ]]; then
     echo "$title"
@@ -29,7 +28,7 @@ publish() {
     return 0
   fi
   state=$(gh pr list --head "$branch" --base main --state all --limit 1 --json state --jq '.[0].state // ""')
-  if [[ $state == OPEN || ( $branch != bot/stars-* && -n $state ) ]]; then
+  if [[ -n $state ]]; then
     echo "Skipping $branch ($state)"
     git restore README.md
     return 0
@@ -37,8 +36,10 @@ publish() {
   git switch --detach "$base"
   git add README.md
   git commit -m "$title"
-  git push origin "HEAD:refs/heads/$branch"
-  gh pr create --head "$branch" --base main --title "$title" --body "$body"
+  if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+    git push origin "HEAD:refs/heads/$branch"
+  fi
+  echo "- [$title](https://github.com/$GITHUB_REPOSITORY/compare/main...$branch?expand=1)" >> "$GITHUB_STEP_SUMMARY"
   git switch --detach "$base"
 }
 
@@ -60,11 +61,19 @@ function flush( i,j,t) {
   row[n]=$0;next
 }
 {flush()}
-/^\*\*[0-9]+ projects/ {sub(/stars each · .*/, "stars each · " today "**")}
+/^\*\*[0-9]+ projects/ {sub(/stars to qualify · .*/, "stars to qualify · " today "**")}
 {print}
 END {flush()}' "$tmp/counts" README.md > "$tmp/readme"
 cp "$tmp/readme" README.md
-if [[ ${skip_stars:-false} == true ]]; then git restore README.md; else publish "bot/stars-$(date -u +%F)" "Refresh GitHub stars ($(date -u +%F))" "Review the updated counts and ranking within each section."; fi
+if [[ ${PREVIEW:-true} == true ]]; then
+  git diff -- README.md
+  git restore README.md
+elif ! git diff --quiet -- README.md; then
+  git add README.md
+  git commit -m "Refresh weekly star rankings"
+  git push origin HEAD:main
+  base=$(git rev-parse HEAD)
+fi
 
 jq -r '.[] | [.id,.full_name,.stargazers_count,
   ((.description // .name) | gsub("[^a-zA-Z0-9 .,()+:/-]";" ") | gsub(" +";" ") | .[0:150])] | @tsv' "$tmp/new" > "$tmp/candidates"
@@ -72,7 +81,7 @@ while IFS=$'\t' read -r id repo stars description; do
   grep -Fxiq "$repo" "$tmp/list" && continue
   export LINE="| [${repo#*/}](https://github.com/$repo) | $(awk -v s="$stars" 'BEGIN{printf "%.1fk",s/1000}') | $description |"
   awk '/^\*\*[0-9]+ projects/ {sub(/[0-9]+/,substr($1,3)+1)}
-    /^## Selection and updates/ && !added {
+    /^## Contributing/ && !added {
       print "## New discoveries\n\n| Project | Stars | What it does |\n| --- | ---: | --- |"
       print ENVIRON["LINE"] "\n"
     }
@@ -81,5 +90,5 @@ while IFS=$'\t' read -r id repo stars description; do
     seen && /^\| ---/ {print ENVIRON["LINE"];seen=0;added=1}
   ' README.md > "$tmp/readme"
   cp "$tmp/readme" README.md
-  publish "bot/project-$id" "Add $repo" "https://github.com/$repo has $stars stars. Check the description and move the row to the appropriate section before merging."
+  publish "bot/project-$id" "Add $repo ($stars stars)"
 done < "$tmp/candidates"

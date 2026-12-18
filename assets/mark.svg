@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<title>Awesome Anything</title>
+<rect x="4" y="4" width="152" height="152" rx="40" fill="#201940"/>
+<g stroke="#c1a6ff" stroke-width="15" stroke-linecap="round">
+<path d="M66 33v94M25 57l82 46M25 103l82-46"/>
+</g>
+<circle cx="66" cy="80" r="13" fill="#faf7ff"/>
+<path d="M109 80h24" stroke="#61eac3" stroke-width="12" stroke-linecap="round"/>
+<path d="M121 22q1 17 17 18-16 2-17 18-2-16-18-18 16-1 18-18" fill="#ffe17e"/>
+</svg>
