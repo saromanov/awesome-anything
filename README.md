@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · December 18, 2026**
+**41 projects · 1,000+ stars to qualify · December 19, 2026**
 
 ## Contents
 
@@ -36,13 +36,13 @@ _Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 96.9k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 74.5k | Build command-line interfaces that let agents operate existing software. |
-| [craft-anything](https://github.com/storytold/craft-anything) | 53.8k | Study how an app works and guide a coding agent through building your own version. |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | 17.4k | Port an app to Rust incrementally and replay inputs to compare behavior. |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 97.0k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 74.7k | Build command-line interfaces that let agents operate existing software. |
+| [craft-anything](https://github.com/storytold/craft-anything) | 54.0k | Study how an app works and guide a coding agent through building your own version. |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | 17.5k | Port an app to Rust incrementally and replay inputs to compare behavior. |
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | 7.9k | Profile a slow command and compare proposed patches by runtime and memory use. |
-| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 4.5k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 4.6k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
 | [coop-anything](https://github.com/cranebeaker/coop-anything) | 2.3k | Adapt a single-player game for online or split-screen co-op with an agent. |
 | [Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1.5k | Document how an application behaves and how its components fit together. |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1.3k | Review code and agent configurations against a set of security rules. |
@@ -56,14 +56,14 @@ _Connect agents to apps, documents and learning material._
 | Project | Stars | What it does |
 | --- | ---: | --- |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25.7k | Retrieve information across text, tables, equations and images in documents. |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 8.3k | Turn learning material into playable games. |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 8.4k | Turn learning material into playable games. |
 | [align-anything](https://github.com/PKU-Alignment/align-anything) | 4.7k | Train and evaluate multimodal models against human preferences. |
 | [api-anything](https://github.com/goodnight000/api-anything) | 4.5k | Expose website interactions as API calls for agents. |
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
 | [harness-anything](https://github.com/yb2460/harness-anything) | 3.5k | Let agents operate Office, WPS, Zotero and Photoshop through a common interface. |
 | [transcribe-anything](https://github.com/zackees/transcribe-anything) | 1.5k | Transcribe a local media file or URL with Whisper. |
+| [ontology-anything](https://github.com/gogoymh/ontology-anything) | 1.3k | Extract a structured ontology from documents and media with links to the source material. |
 | [RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | 1.3k | Study recursive self-improvement in agents using world models. |
-| [ontology-anything](https://github.com/gogoymh/ontology-anything) | 1.2k | Extract a structured ontology from documents and media with links to the source material. |
 | [motion-anything](https://github.com/nexu-io/motion-anything) | 1.2k | Describe an animation in chat and refine its motion with an agent. |
 
 [↑ Back to contents](#contents)
