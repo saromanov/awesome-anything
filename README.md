@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · December 21, 2026**
+**42 projects · 1,000+ stars to qualify · December 21, 2026**
 
 ## Contents
 
@@ -115,6 +115,12 @@ _Explore research papers, implementations and case studies._
 | [liliu-avril/Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) | 1.2k | A research survey of Segment Anything and its applications. |
 
 [↑ Back to contents](#contents)
+
+## New discoveries
+
+| Project | Stars | What it does |
+| --- | ---: | --- |
+| [blender-anything](https://github.com/TiElixir/blender-anything) | 1.8k | Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. |
 
 ## Contributing
 
