@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · December 24, 2026**
+**41 projects · 1,000+ stars to qualify · December 25, 2026**
 
 ## Contents
 
@@ -27,7 +27,20 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 Top 10 by net stars gained over seven days. [How it works](CONTRIBUTING.md#trending)
 
 <!-- trending:start -->
-Collecting weekly data. Next comparison available on December 25, 2026 (UTC).
+**2026-12-18 → 2026-12-25 UTC**
+
+| Rank | Project | 7-day gain | Stars |
+| ---: | --- | ---: | ---: |
+| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +1951 | 55786 |
+| 2 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +1276 | 75820 |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +1023 | 9358 |
+| 4 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +954 | 18337 |
+| 5 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +695 | 97612 |
+| 6 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +676 | 5219 |
+| 7 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | +661 | 1888 |
+| 8 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +408 | 8265 |
+| 9 | [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | +190 | 3711 |
+| 10 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | +159 | 4687 |
 <!-- trending:end -->
 
 ## Developer tools
@@ -36,12 +49,12 @@ _Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 97.5k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 75.7k | Build command-line interfaces that let agents operate existing software. |
-| [craft-anything](https://github.com/storytold/craft-anything) | 55.5k | Study how an app works and guide a coding agent through building your own version. |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | 18.2k | Port an app to Rust incrementally and replay inputs to compare behavior. |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 97.6k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 75.8k | Build command-line interfaces that let agents operate existing software. |
+| [craft-anything](https://github.com/storytold/craft-anything) | 55.8k | Study how an app works and guide a coding agent through building your own version. |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | 18.3k | Port an app to Rust incrementally and replay inputs to compare behavior. |
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
-| [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.2k | Profile a slow command and compare proposed patches by runtime and memory use. |
+| [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.3k | Profile a slow command and compare proposed patches by runtime and memory use. |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.2k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
 | [coop-anything](https://github.com/cranebeaker/coop-anything) | 2.4k | Adapt a single-player game for online or split-screen co-op with an agent. |
 | [Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1.5k | Document how an application behaves and how its components fit together. |
@@ -56,9 +69,9 @@ _Connect agents to apps, documents and learning material._
 | Project | Stars | What it does |
 | --- | ---: | --- |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25.8k | Retrieve information across text, tables, equations and images in documents. |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 9.2k | Turn learning material into playable games. |
-| [align-anything](https://github.com/PKU-Alignment/align-anything) | 4.7k | Train and evaluate multimodal models against human preferences. |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 9.4k | Turn learning material into playable games. |
 | [api-anything](https://github.com/goodnight000/api-anything) | 4.7k | Expose website interactions as API calls for agents. |
+| [align-anything](https://github.com/PKU-Alignment/align-anything) | 4.7k | Train and evaluate multimodal models against human preferences. |
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
 | [harness-anything](https://github.com/yb2460/harness-anything) | 3.7k | Let agents operate Office, WPS, Zotero and Photoshop through a common interface. |
 | [ontology-anything](https://github.com/gogoymh/ontology-anything) | 1.9k | Extract a structured ontology from documents and media with links to the source material. |
@@ -97,7 +110,7 @@ _Estimate distances and reconstruct scenes from camera captures._
 | Project | Stars | What it does |
 | --- | ---: | --- |
 | [Depth-Anything](https://github.com/LiheYoung/Depth-Anything) | 8.3k | Estimate relative depth from a single image. |
-| [map-anything](https://github.com/facebookresearch/map-anything) | 4.2k | Reconstruct a scene in metric 3D from multiple views. |
+| [map-anything](https://github.com/facebookresearch/map-anything) | 4.3k | Reconstruct a scene in metric 3D from multiple views. |
 | [3d-model-anything](https://github.com/wesbos/3d-model-anything) | 3.7k | Capture photos and LiDAR on an iPhone and reconstruct a 3D model. |
 | [Video-Depth-Anything](https://github.com/DepthAnything/Video-Depth-Anything) | 2.4k | Estimate depth consistently across long video sequences. |
 
