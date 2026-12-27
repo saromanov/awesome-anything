@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · December 26, 2026**
+**41 projects · 1,000+ stars to qualify · December 27, 2026**
 
 ## Contents
 
@@ -27,20 +27,20 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 Top 10 by net stars gained over seven days. [How it works](CONTRIBUTING.md#trending)
 
 <!-- trending:start -->
-**2026-12-19 → 2026-12-26 UTC**
+**2026-12-20 → 2026-12-27 UTC**
 
 | Rank | Project | 7-day gain | Stars |
 | ---: | --- | ---: | ---: |
-| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2017 | 56036 |
-| 2 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +1216 | 75904 |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +1045 | 9493 |
-| 4 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +908 | 18420 |
-| 5 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +721 | 97720 |
-| 6 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +662 | 5261 |
-| 7 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | +636 | 1904 |
-| 8 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +387 | 8303 |
-| 9 | [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | +195 | 3725 |
-| 10 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | +162 | 4707 |
+| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2022 | 56292 |
+| 2 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +1155 | 76016 |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +1005 | 9613 |
+| 4 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +843 | 18512 |
+| 5 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +738 | 97852 |
+| 6 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +623 | 5297 |
+| 7 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | +543 | 1923 |
+| 8 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +345 | 8337 |
+| 9 | [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | +195 | 3737 |
+| 10 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +163 | 4296 |
 <!-- trending:end -->
 
 ## Developer tools
@@ -49,10 +49,10 @@ _Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 97.7k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 75.9k | Build command-line interfaces that let agents operate existing software. |
-| [craft-anything](https://github.com/storytold/craft-anything) | 56.0k | Study how an app works and guide a coding agent through building your own version. |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | 18.4k | Port an app to Rust incrementally and replay inputs to compare behavior. |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 97.9k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 76.0k | Build command-line interfaces that let agents operate existing software. |
+| [craft-anything](https://github.com/storytold/craft-anything) | 56.3k | Study how an app works and guide a coding agent through building your own version. |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | 18.5k | Port an app to Rust incrementally and replay inputs to compare behavior. |
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.3k | Profile a slow command and compare proposed patches by runtime and memory use. |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.3k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
@@ -69,7 +69,7 @@ _Connect agents to apps, documents and learning material._
 | Project | Stars | What it does |
 | --- | ---: | --- |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25.9k | Retrieve information across text, tables, equations and images in documents. |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 9.5k | Turn learning material into playable games. |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 9.6k | Turn learning material into playable games. |
 | [api-anything](https://github.com/goodnight000/api-anything) | 4.7k | Expose website interactions as API calls for agents. |
 | [align-anything](https://github.com/PKU-Alignment/align-anything) | 4.7k | Train and evaluate multimodal models against human preferences. |
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
@@ -124,7 +124,7 @@ _Explore research papers, implementations and case studies._
 | --- | ---: | --- |
 | [Awesome-Anything](https://github.com/VainF/Awesome-Anything) | 1.9k | Research on general-purpose AI methods across objects, models and tasks. |
 | [Hedlen/awesome-segment-anything](https://github.com/Hedlen/awesome-segment-anything) | 1.7k | Papers, projects and tools built around Segment Anything. |
-| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1.4k | Case studies of agent-assisted reverse engineering. |
+| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1.5k | Case studies of agent-assisted reverse engineering. |
 | [liliu-avril/Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) | 1.2k | A research survey of Segment Anything and its applications. |
 
 [↑ Back to contents](#contents)
