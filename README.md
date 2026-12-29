@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · December 28, 2026**
+**41 projects · 1,000+ stars to qualify · December 29, 2026**
 
 ## Contents
 
@@ -27,20 +27,20 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 Top 10 by net stars gained over seven days. [How it works](CONTRIBUTING.md#trending)
 
 <!-- trending:start -->
-**2026-12-21 → 2026-12-28 UTC**
+**2026-12-22 → 2026-12-29 UTC**
 
 | Rank | Project | 7-day gain | Stars |
 | ---: | --- | ---: | ---: |
-| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2011 | 56595 |
-| 2 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +1141 | 76245 |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +1047 | 9834 |
-| 4 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +806 | 18620 |
-| 5 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +775 | 98017 |
-| 6 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +495 | 5355 |
-| 7 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +275 | 8393 |
-| 8 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | +255 | 1948 |
-| 9 | [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | +198 | 3762 |
-| 10 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +175 | 4315 |
+| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2120 | 56977 |
+| 2 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +1086 | 76363 |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +975 | 9954 |
+| 4 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +842 | 98186 |
+| 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +734 | 18704 |
+| 6 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +347 | 5387 |
+| 7 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +266 | 8430 |
+| 8 | [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | +196 | 3780 |
+| 9 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | +195 | 1967 |
+| 10 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +169 | 4341 |
 <!-- trending:end -->
 
 ## Developer tools
@@ -49,10 +49,10 @@ _Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98.0k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 76.2k | Build command-line interfaces that let agents operate existing software. |
-| [craft-anything](https://github.com/storytold/craft-anything) | 56.6k | Study how an app works and guide a coding agent through building your own version. |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | 18.6k | Port an app to Rust incrementally and replay inputs to compare behavior. |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98.2k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 76.4k | Build command-line interfaces that let agents operate existing software. |
+| [craft-anything](https://github.com/storytold/craft-anything) | 57.0k | Study how an app works and guide a coding agent through building your own version. |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | 18.7k | Port an app to Rust incrementally and replay inputs to compare behavior. |
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.4k | Profile a slow command and compare proposed patches by runtime and memory use. |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.4k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
@@ -69,12 +69,12 @@ _Connect agents to apps, documents and learning material._
 | Project | Stars | What it does |
 | --- | ---: | --- |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25.9k | Retrieve information across text, tables, equations and images in documents. |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 9.8k | Turn learning material into playable games. |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 10.0k | Turn learning material into playable games. |
 | [api-anything](https://github.com/goodnight000/api-anything) | 4.8k | Expose website interactions as API calls for agents. |
 | [align-anything](https://github.com/PKU-Alignment/align-anything) | 4.7k | Train and evaluate multimodal models against human preferences. |
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
 | [harness-anything](https://github.com/yb2460/harness-anything) | 3.8k | Let agents operate Office, WPS, Zotero and Photoshop through a common interface. |
-| [ontology-anything](https://github.com/gogoymh/ontology-anything) | 1.9k | Extract a structured ontology from documents and media with links to the source material. |
+| [ontology-anything](https://github.com/gogoymh/ontology-anything) | 2.0k | Extract a structured ontology from documents and media with links to the source material. |
 | [transcribe-anything](https://github.com/zackees/transcribe-anything) | 1.5k | Transcribe a local media file or URL with Whisper. |
 | [RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | 1.3k | Study recursive self-improvement in agents using world models. |
 | [motion-anything](https://github.com/nexu-io/motion-anything) | 1.2k | Describe an animation in chat and refine its motion with an agent. |
