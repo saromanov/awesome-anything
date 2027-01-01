@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · December 31, 2026**
+**41 projects · 1,000+ stars to qualify · January 1, 2027**
 
 ## Contents
 
@@ -27,20 +27,20 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 Top 10 by net stars gained over seven days. [How it works](CONTRIBUTING.md#trending)
 
 <!-- trending:start -->
-**2026-12-24 → 2026-12-31 UTC**
+**2026-12-25 → 2027-01-01 UTC**
 
 | Rank | Project | 7-day gain | Stars |
 | ---: | --- | ---: | ---: |
-| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2223 | 57749 |
-| 2 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +986 | 98505 |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +920 | 10160 |
-| 4 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +866 | 76557 |
-| 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +728 | 18957 |
-| 6 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +519 | 8736 |
-| 7 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +269 | 5444 |
-| 8 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | +164 | 4824 |
-| 9 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | +131 | 1988 |
-| 10 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +129 | 4377 |
+| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2181 | 57967 |
+| 2 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +1004 | 98616 |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +886 | 10244 |
+| 4 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +804 | 76624 |
+| 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +720 | 19057 |
+| 6 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +524 | 8789 |
+| 7 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +387 | 5606 |
+| 8 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | +160 | 4847 |
+| 9 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +126 | 4392 |
+| 10 | [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything) | +123 | 3840 |
 <!-- trending:end -->
 
 ## Developer tools
@@ -49,13 +49,13 @@ _Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98.5k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98.6k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 76.6k | Build command-line interfaces that let agents operate existing software. |
-| [craft-anything](https://github.com/storytold/craft-anything) | 57.7k | Study how an app works and guide a coding agent through building your own version. |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | 19.0k | Port an app to Rust incrementally and replay inputs to compare behavior. |
+| [craft-anything](https://github.com/storytold/craft-anything) | 58.0k | Study how an app works and guide a coding agent through building your own version. |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | 19.1k | Port an app to Rust incrementally and replay inputs to compare behavior. |
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
-| [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.7k | Profile a slow command and compare proposed patches by runtime and memory use. |
-| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.4k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
+| [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.8k | Profile a slow command and compare proposed patches by runtime and memory use. |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.6k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
 | [coop-anything](https://github.com/cranebeaker/coop-anything) | 2.4k | Adapt a single-player game for online or split-screen co-op with an agent. |
 | [Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1.5k | Document how an application behaves and how its components fit together. |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1.4k | Review code and agent configurations against a set of security rules. |
