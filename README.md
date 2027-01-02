@@ -9,7 +9,7 @@
 
 A curated collection of `*-anything` projects. Explore a codebase, give an app a CLI, track an object through video or reconstruct a room in 3D.
 
-**41 projects · 1,000+ stars to qualify · January 1, 2027**
+**41 projects · 1,000+ stars to qualify · January 2, 2027**
 
 ## Contents
 
@@ -27,20 +27,20 @@ A curated collection of `*-anything` projects. Explore a codebase, give an app a
 Top 10 by net stars gained over seven days. [How it works](CONTRIBUTING.md#trending)
 
 <!-- trending:start -->
-**2026-12-25 → 2027-01-01 UTC**
+**2026-12-26 → 2027-01-02 UTC**
 
 | Rank | Project | 7-day gain | Stars |
 | ---: | --- | ---: | ---: |
-| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2181 | 57967 |
-| 2 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +1004 | 98616 |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +886 | 10244 |
-| 4 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +804 | 76624 |
-| 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +720 | 19057 |
-| 6 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +524 | 8789 |
-| 7 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +387 | 5606 |
-| 8 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | +160 | 4847 |
-| 9 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +126 | 4392 |
-| 10 | [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything) | +123 | 3840 |
+| 1 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | +2787 | 58823 |
+| 2 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +1017 | 98737 |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | +838 | 10331 |
+| 4 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +798 | 76702 |
+| 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | +762 | 19182 |
+| 6 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +562 | 8865 |
+| 7 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | +418 | 5679 |
+| 8 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | +167 | 4874 |
+| 9 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | +134 | 4409 |
+| 10 | [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything) | +133 | 3858 |
 <!-- trending:end -->
 
 ## Developer tools
@@ -49,13 +49,13 @@ _Read, build, port and optimize software._
 
 | Project | Stars | What it does |
 | --- | ---: | --- |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98.6k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 76.6k | Build command-line interfaces that let agents operate existing software. |
-| [craft-anything](https://github.com/storytold/craft-anything) | 58.0k | Study how an app works and guide a coding agent through building your own version. |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | 19.1k | Port an app to Rust incrementally and replay inputs to compare behavior. |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98.7k | Explore a codebase as a searchable knowledge graph and ask questions about it. |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 76.7k | Build command-line interfaces that let agents operate existing software. |
+| [craft-anything](https://github.com/storytold/craft-anything) | 58.8k | Study how an app works and guide a coding agent through building your own version. |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | 19.2k | Port an app to Rust incrementally and replay inputs to compare behavior. |
 | [how-to-secure-anything](https://github.com/veeral-patel/how-to-secure-anything) | 10.3k | Work through a structured guide to identifying risks and designing safeguards. |
-| [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.8k | Profile a slow command and compare proposed patches by runtime and memory use. |
-| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.6k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
+| [fast-anything](https://github.com/EL4CTEO/fast-anything) | 8.9k | Profile a slow command and compare proposed patches by runtime and memory use. |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.7k | Identify and fix repetitive AI-generated design patterns in web and mobile interfaces. |
 | [coop-anything](https://github.com/cranebeaker/coop-anything) | 2.4k | Adapt a single-player game for online or split-screen co-op with an agent. |
 | [Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1.5k | Document how an application behaves and how its components fit together. |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1.4k | Review code and agent configurations against a set of security rules. |
@@ -69,8 +69,8 @@ _Connect agents to apps, documents and learning material._
 | Project | Stars | What it does |
 | --- | ---: | --- |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25.9k | Retrieve information across text, tables, equations and images in documents. |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 10.2k | Turn learning material into playable games. |
-| [api-anything](https://github.com/goodnight000/api-anything) | 4.8k | Expose website interactions as API calls for agents. |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 10.3k | Turn learning material into playable games. |
+| [api-anything](https://github.com/goodnight000/api-anything) | 4.9k | Expose website interactions as API calls for agents. |
 | [align-anything](https://github.com/PKU-Alignment/align-anything) | 4.7k | Train and evaluate multimodal models against human preferences. |
 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | 4.2k | Connect a language model to chat and messaging platforms. |
 | [harness-anything](https://github.com/yb2460/harness-anything) | 3.8k | Let agents operate Office, WPS, Zotero and Photoshop through a common interface. |
@@ -111,7 +111,7 @@ _Estimate distances and reconstruct scenes from camera captures._
 | --- | ---: | --- |
 | [Depth-Anything](https://github.com/LiheYoung/Depth-Anything) | 8.3k | Estimate relative depth from a single image. |
 | [map-anything](https://github.com/facebookresearch/map-anything) | 4.4k | Reconstruct a scene in metric 3D from multiple views. |
-| [3d-model-anything](https://github.com/wesbos/3d-model-anything) | 3.8k | Capture photos and LiDAR on an iPhone and reconstruct a 3D model. |
+| [3d-model-anything](https://github.com/wesbos/3d-model-anything) | 3.9k | Capture photos and LiDAR on an iPhone and reconstruct a 3D model. |
 | [Video-Depth-Anything](https://github.com/DepthAnything/Video-Depth-Anything) | 2.4k | Estimate depth consistently across long video sequences. |
 
 [↑ Back to contents](#contents)
@@ -124,7 +124,7 @@ _Explore research papers, implementations and case studies._
 | --- | ---: | --- |
 | [Awesome-Anything](https://github.com/VainF/Awesome-Anything) | 1.9k | Research on general-purpose AI methods across objects, models and tasks. |
 | [Hedlen/awesome-segment-anything](https://github.com/Hedlen/awesome-segment-anything) | 1.7k | Papers, projects and tools built around Segment Anything. |
-| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1.5k | Case studies of agent-assisted reverse engineering. |
+| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1.6k | Case studies of agent-assisted reverse engineering. |
 | [liliu-avril/Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) | 1.2k | A research survey of Segment Anything and its applications. |
 
 [↑ Back to contents](#contents)
